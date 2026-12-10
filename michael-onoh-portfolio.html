@@ -50,9 +50,9 @@
 .service-card:hover .service-mark{transform:translate(3px,-3px)}
 .practice-heading{padding-bottom:58px}
 .practice-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:12px;align-items:stretch}
-.practice-card{min-height:240px;position:relative;overflow:hidden;padding:21px 22px 19px;border:1px solid rgba(241,239,233,.15);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.095),rgba(255,255,255,.025));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 1px rgba(255,255,255,.08),0 12px 36px rgba(0,0,0,.12);transition:transform .35s,border-color .35s}
+.practice-card{min-height:240px;position:relative;overflow:hidden;padding:21px 22px 19px;border:1px solid rgba(241,239,233,.17);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012));backdrop-filter:blur(16px) saturate(145%);-webkit-backdrop-filter:blur(16px) saturate(145%);box-shadow:inset 0 1px rgba(255,255,255,.09),0 12px 36px rgba(0,0,0,.1);transition:transform .35s,border-color .35s}
 .practice-card:hover{transform:translateY(-5px);border-color:rgba(232,229,220,.4)}
-.practice-card-feature{grid-row:span 2;min-height:492px;background:radial-gradient(circle at 80% 14%,rgba(242,93,54,.16),transparent 33%),linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.025))}
+.practice-card-feature{grid-row:span 2;min-height:492px;background:radial-gradient(circle at 80% 14%,rgba(242,93,54,.09),transparent 33%),linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.012))}
 .practice-meta,.practice-foot{display:block;color:var(--muted)}
 .practice-symbol{position:absolute;right:23px;top:48px;color:var(--orange);font-size:48px;animation:spin 30s linear infinite}
 .practice-card h3{font-size:clamp(23px,3vw,40px);font-weight:500;letter-spacing:-.06em;margin:42px 0 11px}
@@ -61,7 +61,7 @@
 .practice-card p{font-size:12px;color:var(--muted);line-height:1.75;max-width:360px;margin:0}
 .practice-foot{position:absolute;bottom:19px;left:22px;font-size:8px}
 .practice-card-index{position:absolute;right:22px;top:41px;font-size:31px;letter-spacing:-.06em;color:rgba(241,239,233,.22)}
-.experience-heading{align-items:end;padding-bottom:46px}
+.experience{position:relative;isolation:isolate;background:radial-gradient(ellipse at 16% 78%,rgba(242,93,54,.095),transparent 42%),radial-gradient(ellipse at 76% 82%,rgba(112,136,124,.075),transparent 44%)}.experience-heading{align-items:end;padding-bottom:46px}
 .experience-heading h2{font-size:clamp(54px,7.8vw,110px)}
 .experience-controls{display:flex;align-items:center;justify-content:space-between;color:var(--muted);gap:16px;margin-bottom:15px;font-size:8px}
 .experience-buttons{display:flex;align-items:center;gap:14px;color:var(--ink)}
@@ -71,16 +71,16 @@
 .experience-rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(320px,38vw);gap:16px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px max(4vw,calc((100vw - 1280px)/2)) 20px;margin:0 -8.3vw;cursor:grab}
 .experience-rail::-webkit-scrollbar{display:none}
 .experience-rail:active{cursor:grabbing}
-.experience-card{scroll-snap-align:center;min-height:350px;padding:25px 27px;position:relative;border:1px solid rgba(241,239,233,.13);border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.025));backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:inset 0 1px rgba(255,255,255,.08);overflow:hidden}
-.experience-card-feature{background:radial-gradient(circle at 95% 4%,rgba(232,229,220,.1),transparent 32%),linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.035))}
+.experience-card{scroll-snap-align:center;min-height:390px;padding:25px 27px;position:relative;display:flex;flex-direction:column;align-items:flex-start;border:1px solid rgba(241,239,233,.17);border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.01));backdrop-filter:blur(16px) saturate(145%);-webkit-backdrop-filter:blur(16px) saturate(145%);box-shadow:inset 0 1px rgba(255,255,255,.09);overflow:hidden}
+.experience-card-feature{background:radial-gradient(circle at 95% 4%,rgba(232,229,220,.07),transparent 32%),linear-gradient(145deg,rgba(255,255,255,.06),rgba(255,255,255,.015))}
 .experience-card-top{display:flex;justify-content:space-between;color:var(--muted);font-size:8px}
 .experience-card-top span:last-child{color:rgba(241,239,233,.72)}
-.experience-year{display:block;font-size:clamp(62px,8vw,105px);line-height:1;letter-spacing:-.09em;margin:29px 0 12px}
-.experience-card h3{font-size:clamp(26px,3vw,38px);font-weight:500;line-height:1.05;letter-spacing:-.06em;max-width:440px;margin:0}
-.experience-role{margin:10px 0 0;color:var(--orange)}
-.experience-copy{font-size:12px;line-height:1.7;color:var(--muted);max-width:380px;margin:21px 0}
-.experience-tags{display:flex;gap:8px;flex-wrap:wrap;position:absolute;left:27px;bottom:24px}
-.experience-tags span{padding:7px 9px;border:1px solid rgba(241,239,233,.15);border-radius:99px;color:rgba(241,239,233,.75);font-size:8px}
+.experience-year{display:block;font-size:clamp(52px,7vw,86px);line-height:1;letter-spacing:-.09em;margin:26px 0 12px;white-space:nowrap}
+.experience-card h3{font-size:clamp(24px,2.6vw,34px);font-weight:500;line-height:1.12;letter-spacing:-.055em;max-width:100%;margin:0;overflow-wrap:anywhere}
+.experience-role{margin:10px 0 0;color:var(--orange);line-height:1.6}
+.experience-copy{font-size:12px;line-height:1.7;color:var(--muted);max-width:380px;margin:18px 0 22px}
+.experience-tags{display:flex;gap:7px;flex-wrap:wrap;position:static;margin-top:auto;padding-top:4px}
+.experience-tags span{padding:7px 9px;border:1px solid rgba(241,239,233,.18);border-radius:99px;color:rgba(241,239,233,.75);font-size:8px;line-height:1.25}
 .experience-progress{height:1px;background:rgba(241,239,233,.15);margin-top:2px;position:relative}
 .experience-progress span{display:block;width:25%;height:2px;background:var(--orange);transition:width .2s}
 @media(max-width:700px){
@@ -106,10 +106,10 @@
  .experience-buttons{gap:7px}
  .experience-buttons button{width:29px;height:29px}
  .experience-rail{grid-auto-columns:minmax(78vw,86vw);gap:10px;padding:2px 6vw 18px;margin:0 -6vw}
- .experience-card{min-height:345px;padding:21px 20px;border-radius:19px}
- .experience-year{font-size:75px}
- .experience-card h3{font-size:29px}
- .experience-tags{left:20px;bottom:20px}
+ .experience-card{min-height:390px;padding:22px 20px;border-radius:19px}
+ .experience-year{font-size:clamp(55px,14vw,74px)}
+ .experience-card h3{font-size:27px;line-height:1.14}
+ .experience-tags{gap:6px;padding-top:5px}
 }
 @media(prefers-reduced-motion:reduce){.service-card,.practice-card,.service-mark,.practice-symbol,.experience-progress span{transition:none;animation:none}}
 
@@ -168,14 +168,15 @@
       </div>
     </section>
     <section class="experience section-pad" id="experience">
-      <div class="section-label"><span>04 / SELECTED EXPERIENCE</span><span>PROJECTS · 2023 — 2026</span></div>
-      <div class="experience-heading"><h2 class="reveal">Experience across<br>image, identity<br>and <em>digital.</em></h2><p class="experience-intro reveal">A horizontal edit of the selected projects already featured in this portfolio.</p></div>
-      <div class="experience-controls"><span>← SCROLL HORIZONTALLY</span><div class="experience-buttons"><button type="button" class="experience-prev" aria-label="Previous projects">←</button><span class="experience-count" aria-live="polite">01 / 04</span><button type="button" class="experience-next" aria-label="Next projects">→</button></div><span>FOUR PROJECTS · LAGOS</span></div>
-      <div class="experience-rail" tabindex="0" aria-label="Selected project experience">
-        <article class="experience-card experience-card-feature"><div class="experience-card-top"><span>01 / 04</span><span>FEATURED PROJECT</span></div><span class="experience-year">2026</span><h3>Motion in Stillness</h3><p class="experience-role">BRAND FILM</p><p class="experience-copy">A film-led project bringing visual direction and storytelling together.</p><div class="experience-tags"><span>FILM</span><span>CREATIVE DIRECTION</span></div></article>
-        <article class="experience-card"><div class="experience-card-top"><span>02 / 04</span><span>SELECTED PROJECT</span></div><span class="experience-year">2024</span><h3>Soft Focus</h3><p class="experience-role">CAMPAIGN · DIRECTION</p><p class="experience-copy">Campaign imagery and direction, shown through the portrait series in the portfolio.</p><div class="experience-tags"><span>CAMPAIGN</span><span>PHOTOGRAPHY</span></div></article>
-        <article class="experience-card"><div class="experience-card-top"><span>03 / 04</span><span>SELECTED PROJECT</span></div><span class="experience-year">2024</span><h3>Common Ground</h3><p class="experience-role">BRAND STRATEGY · IDENTITY</p><p class="experience-copy">A brand identity project shaped around clarity, character and a shared point of view.</p><div class="experience-tags"><span>BRAND</span><span>IDENTITY</span></div></article>
-        <article class="experience-card"><div class="experience-card-top"><span>04 / 04</span><span>SELECTED PROJECT</span></div><span class="experience-year">2023</span><h3>Everyday Future</h3><p class="experience-role">DIGITAL EXPERIENCE</p><p class="experience-copy">A digital project exploring how useful experiences can also feel thoughtful.</p><div class="experience-tags"><span>DIGITAL</span><span>STORYTELLING</span></div></article>
+      <div class="section-label"><span>04 / EXPERIENCE</span><span>2021 — NOW</span></div>
+      <div class="experience-heading"><h2 class="reveal">A practice in<br>constant <em>motion.</em></h2><p class="experience-intro reveal">Six years of making, directing and building across photography, design, film and digital work.</p></div>
+      <div class="experience-controls"><span>← SCROLL HORIZONTALLY</span><div class="experience-buttons"><button type="button" class="experience-prev" aria-label="Previous experience">←</button><span class="experience-count" aria-live="polite">01 / 05</span><button type="button" class="experience-next" aria-label="Next experience">→</button></div><span>FIVE CHAPTERS · 2021 — NOW</span></div>
+      <div class="experience-rail" tabindex="0" aria-label="Michael Onoh experience timeline">
+        <article class="experience-card experience-card-feature"><div class="experience-card-top"><span>01 / 05</span><span>CURRENT CHAPTER</span></div><span class="experience-year">2026</span><h3>AI Prompt Engineer</h3><p class="experience-role">WEBSITE DEVELOPMENT · FILM</p><p class="experience-copy">Working across AI prompt engineering, website development and film while developing an app.</p><div class="experience-tags"><span>AI</span><span>WEB DEVELOPMENT</span><span>APP IN DEVELOPMENT</span></div></article>
+        <article class="experience-card"><div class="experience-card-top"><span>02 / 05</span><span>2025</span></div><span class="experience-year">2025</span><h3>Film Creative Director</h3><p class="experience-role">CREATIVE DIRECTION · FILM</p><p class="experience-copy">Creative directing for film, shaping the visual approach and the way each story comes through.</p><div class="experience-tags"><span>FILM</span><span>CREATIVE DIRECTION</span></div></article>
+        <article class="experience-card"><div class="experience-card-top"><span>03 / 05</span><span>2023 — 2024</span></div><span class="experience-year">2023—24</span><h3>Brand & Identity Designer</h3><p class="experience-role">BRANDING · IDENTITY DESIGN</p><p class="experience-copy">Building brand identities and visual systems with clarity and character.</p><div class="experience-tags"><span>BRANDING</span><span>IDENTITY</span></div></article>
+        <article class="experience-card"><div class="experience-card-top"><span>04 / 05</span><span>2022</span></div><span class="experience-year">2022</span><h3>Graphic Designer</h3><p class="experience-role">GRAPHIC DESIGN</p><p class="experience-copy">Developing visual ideas through composition, typography and graphic craft.</p><div class="experience-tags"><span>DESIGN</span><span>TYPOGRAPHY</span></div></article>
+        <article class="experience-card"><div class="experience-card-top"><span>05 / 05</span><span>2021</span></div><span class="experience-year">2021</span><h3>Photographer</h3><p class="experience-role">PHOTOGRAPHY</p><p class="experience-copy">Starting my creative practice behind the camera, building an eye for people, places and detail.</p><div class="experience-tags"><span>PHOTOGRAPHY</span><span>IMAGE MAKING</span></div></article>
       </div>
       <div class="experience-progress" aria-hidden="true"><span></span></div>
     </section>
@@ -285,8 +286,9 @@ if(experienceRail){
  const count=document.querySelector('.experience-count');
  const progress=document.querySelector('.experience-progress span');
  const updateExperience=()=>{
-   const step=cards[0]?.getBoundingClientRect().width+(parseFloat(getComputedStyle(experienceRail).columnGap)||0)||1;
-   const index=Math.min(cards.length-1,Math.max(0,Math.round(experienceRail.scrollLeft/step)));
+   const viewportCenter=experienceRail.scrollLeft+experienceRail.clientWidth/2;
+   let index=0,best=Infinity;
+   cards.forEach((card,i)=>{const center=card.offsetLeft+card.offsetWidth/2;const distance=Math.abs(center-viewportCenter);if(distance<best){best=distance;index=i}});
    if(count)count.textContent=String(index+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');
    if(progress)progress.style.width=((index+1)/cards.length*100)+'%';
  };
